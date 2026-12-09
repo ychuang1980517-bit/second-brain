@@ -139,10 +139,10 @@
 - [x] 推 `notes/ai-tools/desktop-commander-mcp-gemini.md` 全文
 - 驗收：兩篇全文的來源連結都在，錯誤說法（例如 Antigravity 每週次數、官方 Muse Bot）已標示為不可信
 
-### 遷移 M5：指導手冊進 Notion 與 NotebookLM（反向同步）
-- [ ] Notion 加一筆「AI 與人協作 GitHub 指導手冊」，寫摘要、11 章大綱、手冊連結，Status 已整理
-- [ ] NotebookLM 加手冊當第 7 個來源，驗證提問一次，確認它能引用手冊回答
-- [ ] `index.md` 第 7 項狀態改成 Notion 與 NotebookLM 都已打勾
+### 遷移 M5：指導手冊進 Notion 與 NotebookLM（反向同步）— 已完成（2026-12-09）
+- [x] Notion 加一筆「AI 與人協作 GitHub 指導手冊」，寫摘要、11 章大綱、手冊連結，Status 已整理
+- [x] NotebookLM 加手冊當第 7 個來源，驗證提問一次，確認它能引用手冊回答
+- [x] `index.md` 第 7 項狀態改成 Notion 與 NotebookLM 都已打勾
 - 驗收：三邊標題一致，Notion、NotebookLM、GitHub 都找得到同一份手冊
 
 ### 遷移 M6：以後每一則新知識

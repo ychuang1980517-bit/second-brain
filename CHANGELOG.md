@@ -10,7 +10,9 @@
 - 更新 `QUEST.md`：新增第二部「第二大腦遷移闖關」M1 至 M6。
 - 更新 `README.md`：結構改為分類版。
 
-待做：M2、M3 全文版搬運；M5 手冊進 Notion 與 NotebookLM。
+2026-12-09 M5 已完成：手冊已寫入 Notion（已整理）並加入 NotebookLM 當第 7 個來源，兩題驗證通過，Notion NotebookLM 已打勾，index.md 第 7 項已改為三邊已同步。
+
+待做：M2、M3 全文版搬運。
 
 ## v1.0.0 — 2026-12-09
 

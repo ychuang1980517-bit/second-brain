@@ -122,16 +122,16 @@
 - [x] 更新 README 結構與 CHANGELOG
 - 驗收：其他 AI 打開 `index.md` 就知道全部內容在哪裡、哪一項還只是精華版
 
-### 遷移 M2：第二大腦方法論 — 精華版已推，全文待搬
-- [x] 推 `notes/second-brain/how-to-build-second-brain.md` 精華版，含修正後的數字定位、Pocket 定位、PARA／Zettelkasten 張力、5 個原始來源
-- [ ] 下一輪：把 Notion 全文對照後搬過來，確認每一句都有來源，搬完把狀態改成「全文已推」
+### 遷移 M2：第二大腦方法論 — 全文已推（2026-12-09）
+- [x] 推 `notes/second-brain/how-to-build-second-brain.md` 全文版，照 Notion 原文搬過來，含修正後的數字定位、Pocket 定位、PARA／Zettelkasten 張力、5 個原始來源
+- [x] 已對照 Notion 全文，確認每一句都有來源，狀態已改成「全文已推」
 - 驗收：精華版的每一句都能在 Notion 全文找到出處，沒有 Muse 自己加的數字
 
-### 遷移 M3：免費 AI-CLI 團隊（FCC + herdr）— 精華版已推，全文待搬
-- [x] 推 `notes/ai-cli/fcc-team-integration.md`：FCC 8082、ECPA 8317、magpie 3425、CC-SWITCH 直接模式
-- [x] 推 `notes/ai-cli/herdr-multi-agent.md`：TUI v0.9.5、9 個 CLI 支援表、Aider 零支援
-- [x] 推 `notes/ai-cli/herdr-roles-dispatch.md`：無內建角色、派工靠 lead 用 CLI
-- [ ] 下一輪：把三篇 Notion 全文搬過來，含提示詞模板與官方來源連結，搬完改狀態
+### 遷移 M3：免費 AI-CLI 團隊（FCC + herdr）— 全文已推（2026-12-09）
+- [x] 推 `notes/ai-cli/fcc-team-integration.md` 全文版，照 Notion 原文搬過來：FCC 8082、ECPA 8317、magpie 3425、CC-SWITCH 直接模式
+- [x] 推 `notes/ai-cli/herdr-multi-agent.md` 全文版：TUI v0.9.5、9 個 CLI 支援表、Aider 零支援
+- [x] 推 `notes/ai-cli/herdr-roles-dispatch.md` 全文版：無內建角色、派工靠 lead 用 CLI，含提示詞模板與官方來源連結
+- [x] 三篇皆已對照 Notion 全文搬過來，未改寫內容，狀態已改成「全文已推」
 - 驗收：埠號、版本、支援表三項關鍵數字，與官方文件一致
 
 ### 遷移 M4：跨機整合與 AI 工具 — 全文已推

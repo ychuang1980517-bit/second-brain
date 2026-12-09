@@ -23,10 +23,10 @@
 
 | # | 標題 | GitHub 路徑 | Notion | NotebookLM 來源 | 狀態 |
 |---|---|---|---|---|---|
-| 1 | 如何建立個人第二大腦知識庫 — 六家 AI 共識整理 | `notes/second-brain/how-to-build-second-brain.md` | 有 | 來源 2（修正版） | 精華版已推，全文在 Notion |
-| 2 | FCC 免費 AI-CLI 團隊整合 — 修正版埠號 | `notes/ai-cli/fcc-team-integration.md` | 有 | 來源 3 | 精華版已推，全文在 Notion |
-| 3 | herdr 多 Agent 編排 — 修正版（TUI 優先） | `notes/ai-cli/herdr-multi-agent.md` | 有 | 來源 4 | 精華版已推，全文在 Notion |
-| 4 | herdr 角色與自動派工 — 修正版 | `notes/ai-cli/herdr-roles-dispatch.md` | 有 | 來源 5 | 精華版已推，全文在 Notion |
+| 1 | 如何建立個人第二大腦知識庫 — 六家 AI 共識整理 | `notes/second-brain/how-to-build-second-brain.md` | 有 | 來源 2（修正版） | 全文已推（2026-12-09） |
+| 2 | FCC 免費 AI-CLI 團隊整合 — 修正版埠號 | `notes/ai-cli/fcc-team-integration.md` | 有 | 來源 3 | 全文已推（2026-12-09） |
+| 3 | herdr 多 Agent 編排 — 修正版（TUI 優先） | `notes/ai-cli/herdr-multi-agent.md` | 有 | 來源 4 | 全文已推（2026-12-09） |
+| 4 | herdr 角色與自動派工 — 修正版 | `notes/ai-cli/herdr-roles-dispatch.md` | 有 | 來源 5 | 全文已推（2026-12-09） |
 | 5 | Tailscale + Herdr + Muse + ChatGPT / Antigravity 跨機整合 — 五家 AI 交叉檢查修正版 | `notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md` | 有 | 來源 6 | 全文已推 |
 | 6 | Desktop Commander + MCP 讓 Gemini 存取本機 | `notes/ai-tools/desktop-commander-mcp-gemini.md` | 無（研究報告） | 無 | 全文已推 |
 | 7 | AI 與人協作 GitHub 指導手冊 | `guides/ai-github-handbook.md` | 有 | 來源 7 | 全文已推，三邊已同步（2026-12-09） |

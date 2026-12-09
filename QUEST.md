@@ -110,6 +110,49 @@
 - 驗收：第一個 PR 從文件、錯字或壞連結開始，不要第一個 PR 就重構架構
 - 對照：手冊 §2.14 開源貢獻流程
 
+## 第二部：第二大腦遷移闖關（把 Notion / NotebookLM 的內容搬上 GitHub）
+
+> v1.0.0 只有指導手冊，是因為那是當時唯一做成 Markdown 全文的內容。其他第二大腦內容本來在 Notion（索引）與 NotebookLM（本體），GitHub 是後加的公開鏡像，所以要一項一項搬過來，不是整批倒進去。
+> 搬運規則：每搬一項，都走一次完整的 GitHub 流程（Issue → 分支 → PR → CI → 合併），這樣遷移本身就是在練 GitHub。分類見 `index.md`，不要超過兩層。
+> v1.1.0 已搬的項目見下表，標 [x] 的是已推入，標 [ ] 的是下一輪要搬的全文版。
+
+### 遷移 M1：總目錄與分類 — 已完成（v1.1.0）
+- [x] 定分類：`guides/`、`notes/second-brain/`、`notes/ai-cli/`、`notes/ai-tools/`、`notes/cross-machine/`、`inbox/`、`archives/`
+- [x] 寫 `index.md`，列出全部 7 項內容、GitHub 路徑、Notion 連結、NotebookLM 來源編號、狀態
+- [x] 更新 README 結構與 CHANGELOG
+- 驗收：其他 AI 打開 `index.md` 就知道全部內容在哪裡、哪一項還只是精華版
+
+### 遷移 M2：第二大腦方法論 — 精華版已推，全文待搬
+- [x] 推 `notes/second-brain/how-to-build-second-brain.md` 精華版，含修正後的數字定位、Pocket 定位、PARA／Zettelkasten 張力、5 個原始來源
+- [ ] 下一輪：把 Notion 全文對照後搬過來，確認每一句都有來源，搬完把狀態改成「全文已推」
+- 驗收：精華版的每一句都能在 Notion 全文找到出處，沒有 Muse 自己加的數字
+
+### 遷移 M3：免費 AI-CLI 團隊（FCC + herdr）— 精華版已推，全文待搬
+- [x] 推 `notes/ai-cli/fcc-team-integration.md`：FCC 8082、ECPA 8317、magpie 3425、CC-SWITCH 直接模式
+- [x] 推 `notes/ai-cli/herdr-multi-agent.md`：TUI v0.9.5、9 個 CLI 支援表、Aider 零支援
+- [x] 推 `notes/ai-cli/herdr-roles-dispatch.md`：無內建角色、派工靠 lead 用 CLI
+- [ ] 下一輪：把三篇 Notion 全文搬過來，含提示詞模板與官方來源連結，搬完改狀態
+- 驗收：埠號、版本、支援表三項關鍵數字，與官方文件一致
+
+### 遷移 M4：跨機整合與 AI 工具 — 全文已推
+- [x] 推 `notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md` 全文（NotebookLM 來源 6）
+- [x] 推 `notes/ai-tools/desktop-commander-mcp-gemini.md` 全文
+- 驗收：兩篇全文的來源連結都在，錯誤說法（例如 Antigravity 每週次數、官方 Muse Bot）已標示為不可信
+
+### 遷移 M5：指導手冊進 Notion 與 NotebookLM（反向同步）
+- [ ] Notion 加一筆「AI 與人協作 GitHub 指導手冊」，寫摘要、11 章大綱、手冊連結，Status 已整理
+- [ ] NotebookLM 加手冊當第 7 個來源，驗證提問一次，確認它能引用手冊回答
+- [ ] `index.md` 第 7 項狀態改成 Notion 與 NotebookLM 都已打勾
+- 驗收：三邊標題一致，Notion、NotebookLM、GitHub 都找得到同一份手冊
+
+### 遷移 M6：以後每一則新知識
+- [ ] 新東西先放 `inbox/`，寫一句「這對我有什麼用」
+- [ ] AI 團隊交叉檢查 → Muse 開原文核對 → 列來源連結
+- [ ] 同時寫入三處：Notion 一筆、NotebookLM 一個來源、GitHub 一個 Markdown 檔
+- [ ] 走 PR 流程推上 GitHub，合併後在 `index.md` 加一行，在 CHANGELOG 記一筆
+- [ ] 加新主題升 minor（v1.2.0、v1.3.0），只修錯字升 patch，大改結構才升 major
+- 驗收：新知識在三處都找得到，標題一致，來源連結都能點開
+
 ## 版本規則：v1、v1.1、v2 怎麼分
 
 - 每一次推上去都是一個 commit，不是版本。

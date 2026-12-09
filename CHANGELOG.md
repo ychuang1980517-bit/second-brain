@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.1.0 — 2026-12-09（進行中）
+
+第二大腦其他內容分類並推入。
+
+- 新增 `index.md`：第二大腦總目錄，分類與全部 7 項內容對照表。
+- 新增 `notes/second-brain/how-to-build-second-brain.md` 精華版、 `notes/ai-cli/fcc-team-integration.md`、`notes/ai-cli/herdr-multi-agent.md`、`notes/ai-cli/herdr-roles-dispatch.md` 精華版。
+- 新增 `notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md` 全文、`notes/ai-tools/desktop-commander-mcp-gemini.md` 全文。
+- 更新 `QUEST.md`：新增第二部「第二大腦遷移闖關」M1 至 M6。
+- 更新 `README.md`：結構改為分類版。
+
+待做：M2、M3 全文版搬運；M5 手冊進 Notion 與 NotebookLM。
+
 ## v1.0.0 — 2026-12-09
 
 第一版，第二大腦公開 repo 正式開始。

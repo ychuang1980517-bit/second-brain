@@ -1,6 +1,6 @@
 # 第二大腦總目錄
 
-> 版本：v1.1.0（2026-12-09，進行中）｜本頁是 GitHub 版第二大腦的入口，其他 AI 先讀這頁，再點進各檔案。
+> 版本：v1.2.0（2026-12-10）｜本頁是 GitHub 版第二大腦的入口，其他 AI 先讀這頁，再點進各檔案。
 > 本體仍是 NotebookLM「第二大腦」（https://notebook.google.com/notebook/fab593ae-3935-4461-b99c-a4cd48dbe66c），Notion「第二大腦知識庫」是索引，GitHub 是給其他 AI 看的公開鏡像。三邊是同一份內容，GitHub 這邊以 Markdown 為主。
 
 ## 知識分類
@@ -10,6 +10,7 @@
 | 資料夾 | PARA | 主題 | 說明 |
 |---|---|---|---|
 | `guides/` | Resources | 指導手冊 | 可以照著做的長篇手冊，例如 GitHub 協作手冊 |
+| `guides/taigi-production/` | Resources | Taigi Production 台語文專業產品 | 台語文輸出規則、詞彙庫文字版、解析與校對報告 |
 | `notes/second-brain/` | Resources | 第二大腦方法論 | 怎麼做第二大腦、PARA、Zettelkasten、查證規則 |
 | `notes/ai-cli/` | Resources | 免費 AI-CLI 團隊 | FCC、CC-SWITCH、magpie、ECPA、herdr |
 | `notes/ai-tools/` | Resources | AI 工具解析 | 單一工具的深入查證，例如 Desktop Commander + MCP |
@@ -30,6 +31,7 @@
 | 5 | Tailscale + Herdr + Muse + ChatGPT / Antigravity 跨機整合 — 五家 AI 交叉檢查修正版 | `notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity.md` | 有 | 來源 6 | 全文已推 |
 | 6 | Desktop Commander + MCP 讓 Gemini 存取本機 | `notes/ai-tools/desktop-commander-mcp-gemini.md` | 無（研究報告） | 無 | 全文已推 |
 | 7 | AI 與人協作 GitHub 指導手冊 | `guides/ai-github-handbook.md` | 有 | 來源 7 | 全文已推，三邊已同步（2026-12-09） |
+| 8 | Taigi Production 台語文專業產品 | `guides/taigi-production/README.md` | 無 | 無 | 全文已推（2026-12-10） |
 
 註：NotebookLM 來源 1 是最初的簡介（捕捉、整理、提煉、表達、PARA），沒有獨立的 Notion 頁面，本目錄不另立檔案，它的內容已併入第 1 項。
 

@@ -1,3 +1,21 @@
+---
+title: 如何建立個人第二大腦知識庫 — 六家 AI 共識整理
+type: method
+aliases: []
+categories: [second-brain, method]
+sources:
+  - url: https://fortelabs.com/blog/para/
+    title: The PARA Method (Tiago Forte)
+    accessed: 2026-12-08
+  - url: https://zettelkasten.de/introduction
+    title: Introduction to the Zettelkasten Method
+    accessed: 2026-12-08
+status: active
+lang: zh-TW
+created: 2026-12-08
+updated: 2026-12-12
+---
+
 # 如何建立個人第二大腦知識庫 — 六家 AI 共識整理
 
 > 全文版，照 Notion 原文搬過來，未改寫內容。

@@ -1,3 +1,16 @@
+---
+title: MCP、Skill 與工具討論摘要：已完成、未完待續與萃取知識
+type: synthesis
+aliases: []
+categories: [ai-tools, mcp, skills]
+sources: []
+status: active
+stale_after: 2027-03-12
+lang: zh-TW
+created: 2026-12-12
+updated: 2026-12-12
+---
+
 # MCP、Skill 與工具討論摘要：已完成、未完待續與萃取知識
 
 日期：2026-12-12。來源是 MCP、Skill 與工具專門副聊天室 2026-12-10 到 2026-12-12 的討論與實測。所有結論都經過實測或開原文核對，未實測的明確標示。

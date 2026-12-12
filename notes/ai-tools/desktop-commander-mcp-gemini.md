@@ -1,3 +1,19 @@
+---
+title: Desktop Commander + MCP 讓 Gemini 存取本機：深入查證報告
+type: synthesis
+aliases: []
+categories: [ai-tools, mcp, desktop-commander]
+sources:
+  - url: https://desktopcommander.app/help/getting-started/connect-to-gemini
+    title: Desktop Commander — Connect to Gemini
+    accessed: 2026-12-08
+status: active
+stale_after: 2027-03-12
+lang: zh-TW
+created: 2026-12-08
+updated: 2026-12-12
+---
+
 # Desktop Commander + MCP 讓 Gemini 存取本機：深入查證報告
 
 > 語言：台灣正體中文。查證時間：2026-12-08（使用者時區 CST）。本報告未實際安裝、未執行任何指令、未登入任何帳號；所有結論來自公開文件與索引抓取，並以「官方文件 / 廠商 GitHub / 次級整理 / 社群貼文」分級標示。關鍵事實皆附來源連結。

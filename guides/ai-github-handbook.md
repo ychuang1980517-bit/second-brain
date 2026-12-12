@@ -1,3 +1,16 @@
+---
+title: AI 與人協作 GitHub 指導手冊
+type: guide
+aliases: []
+categories: [github, guide]
+sources: []
+status: active
+stale_after: 2027-03-12
+lang: zh-TW
+created: 2026-12-09
+updated: 2026-12-12
+---
+
 # AI 與人協作 GitHub 指導手冊
 
 > 版本：v1.0.0（2026-12-09）｜狀態：第一版，邊做邊實驗、邊驗證邊修正

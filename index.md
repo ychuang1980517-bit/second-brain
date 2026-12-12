@@ -1,7 +1,7 @@
 # 第二大腦總目錄
 
-> 版本：v1.4.0（2026-12-12）｜本頁是 GitHub 版第二大腦的入口，其他 AI 先讀這頁，再點進各檔案。
-> 本體仍是 NotebookLM「第二大腦」（https://notebook.google.com/notebook/fab593ae-3935-4461-b99c-a4cd48dbe66c），Notion「第二大腦知識庫」是索引，GitHub 是給其他 AI 看的公開鏡像。三邊是同一份內容，GitHub 這邊以 Markdown 為主。
+> 版本：v1.5.0（2026-12-12）｜本頁是第二大腦的入口，其他 AI 先讀這頁與 `SCHEMA.md`、`purpose.md`，再點進各檔案。
+> 本 repo 的純 Markdown + git 是唯一知識真相；Notion「第二大腦知識庫」是索引鏡像，NotebookLM「第二大腦」是查詢鏡像，同步方向固定 GitHub → 鏡像，不反向回寫。內容授權 CC BY-SA 4.0（見 `LICENSE`）。
 
 ## 知識分類
 
@@ -41,7 +41,7 @@
 
 1. **收件匣**：新東西先放 `inbox/`，寫一句「這對我有什麼用」。
 2. **AI 團隊交叉檢查**：值得的先問五家 AI，再由 Muse 對原文核對，列來源連結。
-3. **寫入三處**：Notion 加一筆、NotebookLM 加一個來源、GitHub 加一個 Markdown 檔，三邊標題一致。
+3. **寫入真相層**：GitHub 加一個 Markdown 檔（依 `SCHEMA.md` frontmatter 與 wikilinks 規範），再同步鏡像（Notion 加一筆、NotebookLM 加一個來源），標題一致；鏡像修改不回寫，進知識層須走查核與 PR。
 4. **走 PR 流程**：GitHub 那邊不要直接推 main，開分支、開 PR、等 CI、合併，詳見 `QUEST.md`。
 5. **版本**：加新主題是 v1.1.0、v1.2.0 這樣升 minor；只修錯字是 patch；大改結構才是 v2.0.0。
 

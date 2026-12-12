@@ -511,3 +511,10 @@ FCC／CC Switch／magpie／EasyCLIProxyAPI 都不是「額度本身」，它們�
 - magpie：https://github.com/yetone/magpie
 - CLIProxyAPI：https://index.devtoolwatch.com/tools/router-for-me-cliproxyapi/
 - Herdr 價格：https://www.revoyant.com/product/herdr
+
+
+## 相關筆記
+
+- [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]
+- [[notes/ai-tools/desktop-commander-mcp-gemini|Desktop Commander + MCP]]
+- [[notes/ai-cli/fcc-team-integration|FCC 免費 AI-CLI 團隊整合]]

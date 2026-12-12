@@ -566,3 +566,9 @@ Desktop Commander 本身沒有白名單。若你堅持要白名單，只能在�
 - Antigravity 定價彙整（次級）：https://www.cloudzero.com/blog/google-antigravity-pricing/ ；https://usewhichtool.com/tools/google-antigravity
 - Codex 定價彙整（次級）：https://vdf.ai/blog/codex-pricing/ ；https://jonathanmontoya.com/post/codex-pricing
 - 公司電腦 AppLocker／Intune（Microsoft Q&A／次級）：https://learn.microsoft.com/en-sg/answers/questions/5644600/how-to-block-a-file-type-from-running-using-applic ；https://techcommunity.microsoft.com/discussions/microsoft-intune/blocking-installation-of-software-via-intune/4374634
+
+
+## 相關筆記
+
+- [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要]]
+- [[notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity|Tailscale 跨機整合]]

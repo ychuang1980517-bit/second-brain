@@ -622,3 +622,10 @@ CI 在 <lint / typecheck / test / build> 這一關失敗了。
 - `notes/source-02-kucw-codespaces.md`（kucw.io + Codespaces）
 - `notes/source-03-ithome.md`（兩套鐵人賽 30 篇清單）
 - `notes/source-04-official-ai.md`（官方文件與 AI 協作補充來源）
+
+
+## 相關筆記
+
+- [[quest|second-brain 冒險任務]]
+- [[notes/second-brain/how-to-build-second-brain|如何建立個人第二大腦]]
+- [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要]]

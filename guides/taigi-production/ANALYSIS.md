@@ -231,3 +231,10 @@
 附件是一套完整且自我一致性很高的生產系統：Spec 定原則、Runtime 定執行、詞彙庫定證據、俗語與小王子定風格。最強的三點是：優先順序明確（意義壓倒一切）、證據先於定詞（BIO-001 的教訓已寫進制度）、以及路由表把 303,635 筆資料變成可執行的查詞路徑。
 
 最需要先補的三個洞是：分析與生產的語言模式切換、三筆待確認術語、以及三份缺失的證據來源檔。這三個定下來，之後在這個副聊天室就可以直接進入生產，不用每次再討論規則。
+
+
+## 相關筆記
+
+- [[guides/taigi-production/formosa-betrayed/progress|Formosa Betrayed 校對進度]]
+- [[guides/taigi-production/formosa-betrayed/reports/report_all|Formosa Betrayed 總報告]]
+- [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要]]

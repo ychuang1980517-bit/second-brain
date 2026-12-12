@@ -58,3 +58,11 @@
 - 私人電腦是 Muse 的手：Desktop Commander Remote 做檔案、終端機、程序、設定層級控制，不是遠端桌面 GUI。寫入、刪除、安裝、改設定要在使用者授權範圍內，長指令用 call_id 或 PID 等結果、不要重試同一領指令。
 - 共用基礎要記錄位置、不要搬位：uv 與 Playwright 是之後所有私人電腦工具的共用基礎，venv 搬位路徑會壞，新工具先檢查已裝的、不要重裝。
 - 連接器限制不是藉口：GitHub 連接器不能建 repo，就用私人電腦 Chrome 建。工具不行就換一條真實的路，查不到就如實標示。
+
+
+## 相關筆記
+
+- [[notes/ai-tools/skillops-suite-comparison|SkillOps 三技能對照表]]
+- [[notes/ai-tools/desktop-commander-mcp-gemini|Desktop Commander + MCP]]
+- [[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]
+- [[guides/taigi-production/analysis|Taigi Production 解析]]

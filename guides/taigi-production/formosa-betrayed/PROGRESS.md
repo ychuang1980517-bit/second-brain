@@ -59,3 +59,10 @@
 - 2026-12-10 03:27：Appendix 02 完成（5 份，改動 14 位，意思改動 0 位；查無直接詞頭 7 詞保留原譯；待使用者決定 5 項，見 REPORT_Appendix02.md）。Notes 已分派。
 - 2026-12-10 03:36：Notes 完成（21 份，改動 6 位，意思改動 6 位；待使用者決定 4 項，見 REPORT_Notes.md）。全冊完成。
 - 2026-12-10 03:36：總報告 REPORT_ALL.md 已寫好。全冊共 209 份校對檔（原始 207＋拆出 2）、25 份章報告＋總報告，改動總數 2,409 位，意思改動約 214 位。兩个「缺件」攏毋是真正缺，內容誤囥 tī 前一章尾溜，已經拆出獨立成檔。
+
+
+## 相關筆記
+
+- [[guides/taigi-production/formosa-betrayed/reports/report_all|Formosa Betrayed 總報告]]
+- [[guides/taigi-production/formosa-betrayed/inventory|Formosa Betrayed 清單與計畫]]
+- [[guides/taigi-production/analysis|Taigi Production 解析]]

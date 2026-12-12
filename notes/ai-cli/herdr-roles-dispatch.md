@@ -99,3 +99,9 @@ herdr agent start coder --kind codex 會啟動原生 codex，因為 --kind 是�
 ## 未來規則
 
 以後所有 AI 網頁回答都要列出來源連結，Muse 再開啟連結確認，免費版 AI 胡說的可能性較高，不能只信總結，也不能只信多數。提問前提本身也可能有誤，要先核對前提再問。
+
+
+## 相關筆記
+
+- [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]
+- [[notes/ai-cli/fcc-team-integration|FCC 免費 AI-CLI 團隊整合]]

@@ -75,3 +75,10 @@
 ## 未來規則
 
 以後所有 AI 網頁回答都要列出來源連結，Muse 再開啟連結確認，免費版 AI 胡說的可能性較高，不能只信總結，也不能只信多數。
+
+
+## 相關筆記
+
+- [[notes/ai-cli/herdr-multi-agent|herdr 多 Agent 編排]]
+- [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]
+- [[notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity|Tailscale 跨機整合]]

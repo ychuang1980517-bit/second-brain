@@ -83,3 +83,9 @@
 - `skill-evolution/SKILL.md`，版本 2026.8.15（新版；舊版 2026.6.23），`github.com/AllanYiin/skills/tree/main/skills/skill-evolution`
 - `skill-optimizer/SKILL.md`，版本 2026.8.15，`github.com/AllanYiin/skills/tree/main/skills/skill-optimizer`
 - 原始檔案：YEN 2026-12-11 上傳的 `skills.zip`，三領 skill 共 148 個檔案；新版 `skill-evolution.zip`（40K），`skill-evolution/` 共 39 個檔案，SKILL.md 23,312 字節。
+
+
+## 相關筆記
+
+- [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要]]
+- [[notes/second-brain/how-to-build-second-brain|如何建立個人第二大腦]]

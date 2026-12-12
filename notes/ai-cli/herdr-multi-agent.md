@@ -86,3 +86,10 @@ Muse 提問時的前提是錯的：不是 TUI 和桌面版都跑在 herdr-core �
 ## 未來規則
 
 以後所有 AI 網頁回答都要列出來源連結，Muse 再開啟連結確認，免費版 AI 胡說的可能性較高，不能只信總結，也不能只信多數。提問前提本身也可能有誤，要先核對前提再問。
+
+
+## 相關筆記
+
+- [[notes/ai-cli/herdr-roles-dispatch|herdr 角色與自動派工]]
+- [[notes/ai-cli/fcc-team-integration|FCC 免費 AI-CLI 團隊整合]]
+- [[notes/cross-machine/tailscale-herdr-muse-chatgpt-antigravity|Tailscale 跨機整合]]

@@ -65,3 +65,10 @@ PARA 要求先分四類歸檔，Zettelkasten 主張不要預設分類、不要�
 ## 未來規則（YEN 要求）
 
 以後所有 AI 網頁回答都要列出來源連結，Muse 再開啟連結確認，免費版 AI 胡說的可能性較高，不能只信總結。
+
+
+## 相關筆記
+
+- [[notes/ai-tools/mcp-skill-tools-summary|MCP、Skill 與工具討論摘要]]
+- [[notes/ai-tools/skillops-suite-comparison|SkillOps 三技能對照表]]
+- [[guides/ai-github-handbook|AI 與人協作 GitHub 指導手冊]]

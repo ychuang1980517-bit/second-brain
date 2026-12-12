@@ -65,3 +65,9 @@
 - 校對檔 kap 各章報告：`~/workspace/taigi-production/formosa-betrayed/proofread/`
 - 進度記錄：`~/workspace/taigi-production/formosa-betrayed/PROGRESS.md`
 - 清單 kap 計畫：`~/workspace/taigi-production/formosa-betrayed/INVENTORY.md`
+
+
+## 相關筆記
+
+- [[guides/taigi-production/formosa-betrayed/progress|Formosa Betrayed 校對進度]]
+- [[guides/taigi-production/formosa-betrayed/reports/unification_report|Formosa Betrayed 全冊統一報告]]

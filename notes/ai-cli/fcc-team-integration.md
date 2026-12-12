@@ -1,3 +1,19 @@
+---
+title: FCC 免費 AI-CLI 團隊整合 — 修正版埠號
+type: synthesis
+aliases: []
+categories: [ai-cli, fcc]
+sources:
+  - url: https://github.com/Alishahryar1/free-claude-code
+    title: free-claude-code (FCC)
+    accessed: 2026-12-08
+status: active
+stale_after: 2027-03-12
+lang: zh-TW
+created: 2026-12-08
+updated: 2026-12-12
+---
+
 # FCC 免費 AI-CLI 團隊整合 — 修正版埠號
 
 > 全文版，照 Notion 原文搬過來，未改寫內容。

@@ -1,3 +1,19 @@
+---
+title: SkillOps 三技能精簡對照表：skill-creator-advanced、skill-evolution、skill-optimizer
+type: comparison
+aliases: []
+categories: [ai-tools, skills]
+sources:
+  - url: https://github.com/AllanYiin/skills/tree/main/skills/
+    title: AllanYiin/skills（MIT，YEN 上傳 skills.zip 核對）
+    accessed: 2026-12-11
+status: active
+stale_after: 2027-03-12
+lang: zh-TW
+created: 2026-12-11
+updated: 2026-12-12
+---
+
 # SkillOps 三技能精簡對照表：skill-creator-advanced、skill-evolution、skill-optimizer
 
 > 語言：台灣正體中文。整理時間：2026-12-11。來源：YEN 上傳的 `skills.zip`（277K），內含 Allan Yiin 的三個 skill，MIT 授權，首頁皆在 `github.com/AllanYiin/skills/tree/main/skills/`。本檔只讀、未安裝、未執行任何腳本；結論來自三份 `SKILL.md` 全文與檔案結構核對。
